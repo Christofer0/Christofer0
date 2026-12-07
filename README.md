@@ -5,7 +5,7 @@
 </div>
 
 ## 🚀 About Me
-- 🎓 I'm a Student
+- 🎓 I'm a Freelancer
 - 💻 Currently focusing on developing my tech skills
 - 🌱 I'm passionate about Software Engineering
 - 📫 Reach me at: brilliancw30@gmail.com
